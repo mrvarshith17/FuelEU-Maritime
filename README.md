@@ -2,8 +2,6 @@
 
 A production-ready compliance management platform for maritime fuel emissions, built with React, Express, and TypeScript.
 
-**Live Demo:** https://98bd6988b1a24a2eb61f18c033f34d3c-b4022ddd7baf428db686a3675.fly.dev/
-
 ---
 
 ## Overview
